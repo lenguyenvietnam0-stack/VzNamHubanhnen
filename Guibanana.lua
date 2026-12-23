@@ -148,6 +148,8 @@ imgHide.BackgroundTransparency = 1
 imgHide.Size = UDim2.new(0, getgenv().UIToggled and (getgenv().T1 and 30 or 40) or (getgenv().T1 and 25 or 30), 0, getgenv().UIToggled and (getgenv().T1 and 30 or 40) or (getgenv().T1 and 25 or 30))
 imgHide.AnchorPoint = Vector2.new(.5, .5)
 imgHide.Position = UDim2.new(.5, 0, .5, 0)
+imgHide.ScaleType = Enum.ScaleType.Crop
+Instance.new("UICorner", imgHide).CornerRadius = UDim.new(1, 0)
 
 local UICornerBtnHide = Instance.new("UICorner")
 UICornerBtnHide.Parent = btnHideFrame
@@ -562,6 +564,8 @@ function Library:CreateWindow(Setting)
 	Ruafimg.BackgroundTransparency = 1.000
 	Ruafimg.Position = UDim2.new(0, 5, 0, 0)
 	Ruafimg.Size = UDim2.new(0, 25, 0, 25)
+	Ruafimg.ScaleType = Enum.ScaleType.Crop
+	Instance.new("UICorner", Ruafimg).CornerRadius = UDim.new(1, 0)
 	Ruafimg.Image = getgenv().UIColor["Logo Image"]
 
 	TextLabelMain.Name = "TextLabelMain"
@@ -702,7 +706,8 @@ function Library:CreateWindow(Setting)
 	UIPage.EasingDirection = Enum.EasingDirection.InOut
 	UIPage.EasingStyle = Enum.EasingStyle.Quart
 	UIPage.Padding = UDim.new(0, 10)
-	UIPage.TweenTime = getgenv().UIColor["Tween Animation 1 Speed"]
+	UIPage.TweenTime = 0
+	UIPage.Animated = false
 
 	UIListLayout:GetPropertyChangedSignal("AbsoluteContentSize"):Connect(function()
 		ControlList.CanvasSize = UDim2.new(0, 0, 0, UIListLayout.AbsoluteContentSize.Y + 5)
@@ -1104,12 +1109,6 @@ function Library:CreateWindow(Setting)
 		PageButton.MouseButton1Click:Connect(function()
 			if tostring(UIPage.CurrentPage) == PageContainer.Name then 
 				return
-			end
-
-			for i, v in pairs(MainPage:GetChildren()) do
-				if not (v:IsA('UIPageLayout')) and not (v:IsA('UICorner')) then
-					v.Visible = false
-				end
 			end
 
 			PageContainer.Visible = true 
