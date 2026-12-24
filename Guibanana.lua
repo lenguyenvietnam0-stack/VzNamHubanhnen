@@ -3944,6 +3944,7 @@ do
 		["Game Time"] = "Thời Gian Chơi",
 		["Mirage Island"] = "Đảo Bí Ẩn",
 		["Status"] = "Trạng Thái",
+		["Portal saved"] = "Đã Lưu Cổng",
 		["Submerged Island"] = "Đảo Ngầm",
 		["Flying to Submarine Worker"] = "Đang Bay Đến NPC Tàu Ngầm",
 		["Travelling to Submerged Island"] = "Đang Qua Đảo Ngầm",
