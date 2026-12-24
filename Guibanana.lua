@@ -11,37 +11,37 @@ getgenv().Nousigi = true
 
 local DisableAnimation = game.Players.LocalPlayer.PlayerGui:FindFirstChild('TouchGui')
 local T1UIColor = {
-	["Border Color"] = Color3.fromRGB(255, 206, 27),
+	["Border Color"] = Color3.fromRGB(235, 45, 55),
 	["Click Effect Color"] = Color3.fromRGB(230, 230, 230),
 	["Setting Icon Color"] = Color3.fromRGB(230, 230, 230),
 	["Logo Image"] = "rbxassetid://123510710343253",
 	["Search Icon Color"] = Color3.fromRGB(240, 240, 230),
-	["Search Icon Highlight Color"] = Color3.fromRGB(255, 206, 27),
+	["Search Icon Highlight Color"] = Color3.fromRGB(235, 45, 55),
 	["GUI Text Color"] = Color3.fromRGB(235, 235, 230),
 	["Text Color"] = Color3.fromRGB(235, 235, 230),
 	["Placeholder Text Color"] = Color3.fromRGB(170, 170, 160),
-	["Title Text Color"] = Color3.fromRGB(255, 206, 27),
+	["Title Text Color"] = Color3.fromRGB(235, 45, 55),
 	["Background Main Color"] = Color3.fromRGB(18, 18, 22),
 	["Background 1 Color"] = Color3.fromRGB(28, 28, 34),
 	["Background 1 Transparency"] = 0.1,
 	["Background 2 Color"] = Color3.fromRGB(38, 38, 46),
 	["Background 3 Color"] = Color3.fromRGB(48, 48, 56),
 	["Background Image"] = "",
-	["Page Selected Color"] = Color3.fromRGB(255, 206, 27),
+	["Page Selected Color"] = Color3.fromRGB(235, 45, 55),
 	["Section Text Color"] = Color3.fromRGB(220, 220, 210),
-	["Section Underline Color"] = Color3.fromRGB(255, 206, 27),
-	["Toggle Border Color"] = Color3.fromRGB(255, 206, 27),
+	["Section Underline Color"] = Color3.fromRGB(235, 45, 55),
+	["Toggle Border Color"] = Color3.fromRGB(235, 45, 55),
 	["Toggle Checked Color"] = Color3.fromRGB(230, 230, 230),
 	["Toggle Desc Color"] = Color3.fromRGB(185, 185, 185),
-	["Button Color"] = Color3.fromRGB(255, 206, 27),
+	["Button Color"] = Color3.fromRGB(235, 45, 55),
 	["Label Color"] = Color3.fromRGB(38, 38, 42),
 	["Dropdown Icon Color"] = Color3.fromRGB(230, 230, 230),
-	["Dropdown Selected Color"] = Color3.fromRGB(255, 206, 27),
-	["Dropdown Selected Check Color"] = Color3.fromRGB(219, 177, 23),
-	["Textbox Highlight Color"] = Color3.fromRGB(255, 206, 27),
-	["Box Highlight Color"] = Color3.fromRGB(255, 206, 27),
-	["Slider Line Color"] = Color3.fromRGB(255, 206, 27),
-	["Slider Highlight Color"] = Color3.fromRGB(194, 156, 20),
+	["Dropdown Selected Color"] = Color3.fromRGB(235, 45, 55),
+	["Dropdown Selected Check Color"] = Color3.fromRGB(190, 30, 40),
+	["Textbox Highlight Color"] = Color3.fromRGB(235, 45, 55),
+	["Box Highlight Color"] = Color3.fromRGB(235, 45, 55),
+	["Slider Line Color"] = Color3.fromRGB(235, 45, 55),
+	["Slider Highlight Color"] = Color3.fromRGB(170, 25, 35),
 	["Tween Animation 1 Speed"] = DisableAnimation and 0 or 0.25,
 	["Tween Animation 2 Speed"] = DisableAnimation and 0 or 0.5,
 	["Tween Animation 3 Speed"] = DisableAnimation and 0 or 0.1,
@@ -343,7 +343,7 @@ local libCreateNoti = function(Setting)
 	local colorG = tostring(Library_Function.Getcolor(getgenv().UIColor['Title Text Color'])[2])
 	local colorB = tostring(Library_Function.Getcolor(getgenv().UIColor['Title Text Color'])[3])
 	local color = colorR .. ',' .. colorG .. ',' .. colorB
-    TextLabelNoti.Text = "<font color=\"rgb(" .. tostring(color or "255,206,27") .. ")\">" .. tostring("VzNamHub : Blox Fruit") .. "</font> " .. tostring(getgenv().TitleNameNoti or "")
+    TextLabelNoti.Text = "<font color=\"rgb(" .. tostring(color or "235,45,55") .. ")\">" .. tostring("VzNamHub : Blox Fruit") .. "</font> " .. tostring(getgenv().TitleNameNoti or "")
     
 	TextLabelNoti.Name = "TextLabelNoti"
 	TextLabelNoti.Parent = Topnoti
@@ -510,7 +510,7 @@ function Library:CreateWindow(Setting)
 
 	local uistr = Instance.new("UIStroke", MainContainer);
 	uistr.Thickness = 1;
-	uistr.Color = Color3.fromRGB(90, 90, 70);
+	uistr.Color = Color3.fromRGB(95, 60, 62);
 
 	local uigradient = Instance.new("UIGradient", MainContainer);
 	uigradient.Color = ColorSequence.new{
@@ -552,7 +552,7 @@ function Library:CreateWindow(Setting)
 	
 	local TopStroke = Instance.new("Frame", TopMain)
 	TopStroke.Name = "TopStroke"
-	TopStroke.BackgroundColor3 = Color3.fromRGB(90, 90, 70)
+	TopStroke.BackgroundColor3 = Color3.fromRGB(95, 60, 62)
 	TopStroke.BackgroundTransparency = 0.6
 	TopStroke.BorderSizePixel = 0
 	TopStroke.Position = UDim2.new(0, 0, 1, -1)
@@ -585,7 +585,7 @@ function Library:CreateWindow(Setting)
 	local colorG = tostring(Library_Function.Getcolor(getgenv().UIColor['Title Text Color'])[2])
 	local colorB = tostring(Library_Function.Getcolor(getgenv().UIColor['Title Text Color'])[3])
 	local color = colorR .. ',' .. colorG .. ',' .. colorB
-    TextLabelMain.Text = "<font color=\"rgb(" .. tostring(color or "255,206,27") .. ")\">" .. tostring(TitleNameMain or "VzNamHub : Blox Fruit") .. "</font> " .. tostring(getgenv().MainDesc or "")
+    TextLabelMain.Text = "<font color=\"rgb(" .. tostring(color or "235,45,55") .. ")\">" .. tostring(TitleNameMain or "VzNamHub : Blox Fruit") .. "</font> " .. tostring(getgenv().MainDesc or "")
 
 	PageControl.Name = "Background1"
 	PageControl.Parent = Concacmain
@@ -595,7 +595,7 @@ function Library:CreateWindow(Setting)
 	PageControl.BackgroundTransparency = 0.1
 
 	local pageControlStroke = Instance.new("UIStroke", PageControl)
-	pageControlStroke.Color = Color3.fromRGB(90, 90, 70)
+	pageControlStroke.Color = Color3.fromRGB(95, 60, 62)
 	pageControlStroke.Thickness = 1
 
 	local pageControlGradient = Instance.new("UIGradient", PageControl)
@@ -1149,7 +1149,7 @@ function Library:CreateWindow(Setting)
 			Section.ClipsDescendants = true
 
 			local sectionStroke = Instance.new("UIStroke", Section)
-			sectionStroke.Color = Color3.fromRGB(90, 90, 70)
+			sectionStroke.Color = Color3.fromRGB(95, 60, 62)
 			sectionStroke.Thickness = 1
 
 			local sectionGradient = Instance.new("UIGradient", Section)
@@ -1353,7 +1353,7 @@ function Library:CreateWindow(Setting)
 				check.Name = "check"
 				check.Parent = checkbox
 				check.AnchorPoint = Vector2.new(0.5, 0.5)
-				check.BackgroundColor3 = Color3.fromRGB(255, 206, 27)
+				check.BackgroundColor3 = Color3.fromRGB(235, 45, 55)
 				check.Position = UDim2.new(0.5, 0, 0.5, 0)
 				local cac = 5
 				if Desc then
@@ -1519,7 +1519,7 @@ function Library:CreateWindow(Setting)
              ClickArea_1.Name = "ClickArea"
              ClickArea_1.Parent = RowBG_1
              ClickArea_1.AnchorPoint = Vector2.new(1, 0.5)
-             ClickArea_1.BackgroundColor3 = Color3.fromRGB(255, 206, 27)
+             ClickArea_1.BackgroundColor3 = Color3.fromRGB(235, 45, 55)
              ClickArea_1.Position = UDim2.new(1, -8,0.5, 0)
              ClickArea_1.Size = UDim2.new(0, 94,0, 30)
              ClickArea_1.ClipsDescendants = true  -- THÊM DÒNG NÀY: Ngăn ripple tràn ra
@@ -1529,10 +1529,10 @@ function Library:CreateWindow(Setting)
              
              UIGradient_1.Parent = ClickArea_1
              UIGradient_1.Color = ColorSequence.new{
-                 ColorSequenceKeypoint.new(0, Color3.fromRGB(255, 216, 77)), 
-                 ColorSequenceKeypoint.new(0.4, Color3.fromRGB(255, 206, 27)), 
-                 ColorSequenceKeypoint.new(0.6, Color3.fromRGB(235, 186, 17)), 
-                 ColorSequenceKeypoint.new(1, Color3.fromRGB(215, 166, 7))
+                 ColorSequenceKeypoint.new(0, Color3.fromRGB(255, 90, 95)), 
+                 ColorSequenceKeypoint.new(0.4, Color3.fromRGB(235, 45, 55)), 
+                 ColorSequenceKeypoint.new(0.6, Color3.fromRGB(210, 30, 40)), 
+                 ColorSequenceKeypoint.new(1, Color3.fromRGB(180, 20, 30))
              }
              UIGradient_1.Rotation = 90
              
@@ -3567,6 +3567,623 @@ end
         end
 
 	return Main_Function
+end
+
+-- Nut chuyen ngon ngu VI / ENG
+do
+	local DICT = {
+		["Select Weapon"] = "Chọn Vũ Khí",
+		["Auto Farm Level"] = "Tự Động Cày Cấp",
+		["Auto Farm Nearest"] = "Tự Đánh Quái Gần Nhất",
+		["Auto Factory Raid"] = "Tự Đánh Nhà Máy",
+		["Auto Pirate Raid"] = "Tự Đánh Hải Tặc Tấn Công",
+		["Auto Farm Ectoplasm"] = "Tự Cày Ectoplasm",
+		["Auto Farm Chest"] = "Tự Nhặt Rương",
+		["Auto Chest Bypass"] = "Tự Nhặt Rương Bỏ Qua Khoảng Cách",
+		["Stop Items"] = "Dừng Khi Có Vật Phẩm",
+		["Auto Farm Berry"] = "Tự Nhặt Quả Mọng",
+		["Auto Farm Berry + Hop"] = "Tự Nhặt Quả Mọng + Đổi Máy Chủ",
+		["Select Mob"] = "Chọn Quái",
+		["Auto Kill Mob"] = "Tự Đánh Quái Đã Chọn",
+		["Select Island"] = "Chọn Đảo",
+		["Auto Farm All Island"] = "Tự Cày Tất Cả Đảo",
+		["Auto Farm Elite"] = "Tự Săn Elite",
+		["Auto Farm Elite + Hop"] = "Tự Săn Elite + Đổi Máy Chủ",
+		["Auto Attack Rip Indra"] = "Tự Đánh Rip Indra",
+		["Auto Unlocked Haki"] = "Tự Mở Khoá Haki",
+		["Auto Farm Cake Prince"] = "Tự Cày Cake Prince",
+		["Accept Quests"] = "Nhận Nhiệm Vụ",
+		["Auto Summon Cake Prince"] = "Tự Gọi Cake Prince",
+		["Auto Dough King [Fully]"] = "Tự Làm Dough King [Đầy Đủ]",
+		["Auto Farm Dough King"] = "Tự Đánh Dough King",
+		["Auto Farm Dough King + Hop"] = "Tự Đánh Dough King + Đổi Máy Chủ",
+		["Auto Farm Bone"] = "Tự Cày Xương",
+		["Auto Soul Reaper"] = "Tự Đánh Soul Reaper",
+		["Auto Random Bones"] = "Tự Quay Xương",
+		["Auto Try Luck Gravestone"] = "Tự Thử Vận May Bia Mộ",
+		["Auto Pray Gravestone"] = "Tự Cầu Nguyện Bia Mộ",
+		["Auto Farm Boss TOTS"] = "Tự Đánh Boss Tyrant",
+		["Auto Summon Boss"] = "Tự Gọi Boss",
+		["Choose Material"] = "Chọn Nguyên Liệu",
+		["Auto Farm Materials"] = "Tự Cày Nguyên Liệu",
+		["Select Boss"] = "Chọn Boss",
+		["Auto Farm Boss"] = "Tự Đánh Boss",
+		["Auto Farm All Boss"] = "Tự Đánh Tất Cả Boss",
+		["Choose Island"] = "Chọn Đảo",
+		["NPC Health % Switch to Weapon"] = "% Máu Quái Để Đổi Vũ Khí",
+		["Select Skills to Use"] = "Chọn Chiêu Sử Dụng",
+		["Auto Mastery Fruits"] = "Tự Cày Thông Thạo Trái",
+		["Auto Mastery Gun"] = "Tự Cày Thông Thạo Súng",
+		["Auto Mastery All Sword"] = "Tự Cày Thông Thạo Tất Cả Kiếm",
+		["Auto Farm Magnet Token"] = "Tự Cày Xu Nam Châm",
+		["Fast Attack"] = "Đánh Nhanh",
+		["Fast Attack Speed (Hits/s)"] = "Tốc Độ Đánh Nhanh (Lần/Giây)",
+		["Bring Mobs"] = "Gom Quái",
+		["Bring Mobs Amount"] = "Số Quái Gom",
+		["Hover Height Above Mobs"] = "Độ Cao Bay Trên Đầu Quái",
+		["Auto Hop Server with time"] = "Tự Đổi Máy Chủ Theo Giờ",
+		["Hop Delay (Minutes)"] = "Thời Gian Chờ Đổi (Phút)",
+		["Auto Set Spawn Point"] = "Tự Đặt Điểm Hồi Sinh",
+		["Auto Turn on Buso"] = "Tự Bật Haki Vũ Trang",
+		["Auto Haki Observation"] = "Tự Bật Haki Quan Sát",
+		["Auto Turn on Race V3"] = "Tự Bật Tộc V3",
+		["Auto Turn on Race V4"] = "Tự Bật Tộc V4",
+		["Auto Turn on Spin  xyz"] = "Tự Bật Xoay XYZ",
+		["Safe Mode"] = "Chế Độ An Toàn",
+		["Remove Hit VFX"] = "Xoá Hiệu Ứng Đánh",
+		["Remove Death & Respawned VFX"] = "Xoá Hiệu Ứng Chết Và Hồi Sinh",
+		["Disable Notify"] = "Tắt Thông Báo",
+		["Anti AFK"] = "Chống Treo Máy Bị Kick",
+		["Auto Anti - Admin Join Server"] = "Tự Tránh Admin Vào Máy Chủ",
+		["No Clip"] = "Đi Xuyên Tường",
+		["Stats Value"] = "Số Điểm Cộng",
+		["Auto Melee"] = "Tự Cộng Cận Chiến",
+		["Auto Swords"] = "Tự Cộng Kiếm",
+		["Auto Gun"] = "Tự Cộng Súng",
+		["Auto Blox Fruit"] = "Tự Cộng Trái Ác Quỷ",
+		["Auto Defense"] = "Tự Cộng Phòng Thủ",
+		["Select Fishing Rod"] = "Chọn Cần Câu",
+		["Select Bait"] = "Chọn Mồi",
+		["Auto Buy Bait"] = "Tự Mua Mồi",
+		["Auto Fishing"] = "Tự Câu Cá",
+		["Auto Quest Fishing"] = "Tự Nhận Nhiệm Vụ Câu Cá",
+		["Auto Complete Quest"] = "Tự Hoàn Thành Nhiệm Vụ",
+		["Auto Sell Fish"] = "Tự Bán Cá",
+		["Auto Spam Skill Z"] = "Tự Spam Chiêu Z",
+		["Auto Quest Sea 2"] = "Tự Làm Nhiệm Vụ Sea 2",
+		["Auto Quest Sea 3"] = "Tự Làm Nhiệm Vụ Sea 3",
+		["Auto Tushita Sword"] = "Tự Lấy Kiếm Tushita",
+		["Auto Yama Sword"] = "Tự Lấy Kiếm Yama",
+		["Auto Skull Guitar"] = "Tự Lấy Skull Guitar",
+		["Auto Farm Material Skull Guitar"] = "Tự Cày Nguyên Liệu Skull Guitar",
+		["Auto Get CDK [ Last Quest ]"] = "Tự Lấy CDK [ Nhiệm Vụ Cuối ]",
+		["Auto Yama CDK"] = "Tự Làm CDK Yama",
+		["Auto Tushita CDK"] = "Tự Làm CDK Tushita",
+		["Buy Legendary Sword"] = "Mua Kiếm Huyền Thoại",
+		["Buy True Triple Katana Sword"] = "Mua True Triple Katana",
+		["Tween to Legendary Sword Dealer"] = "Bay Đến Người Bán Kiếm Huyền Thoại",
+		["Auto Pole V1"] = "Tự Lấy Gậy V1",
+		["Auto Pole V2 [Beta]"] = "Tự Lấy Gậy V2 [Thử Nghiệm]",
+		["Auto Saw Sword"] = "Tự Lấy Kiếm Cưa",
+		["Auto Saber Sword"] = "Tự Lấy Kiếm Saber",
+		["Auto Cybrog"] = "Tự Lấy Tộc Cyborg",
+		["Auto Usoap's Hat"] = "Tự Lấy Mũ Usoap",
+		["Auto Bisento V2"] = "Tự Lấy Bisento V2",
+		["Auto Warden Sword"] = "Tự Lấy Kiếm Warden",
+		["Auto Marine Coat"] = "Tự Lấy Áo Hải Quân",
+		["Auto Swan Coat"] = "Tự Lấy Áo Swan",
+		["Auto Rengoku Sword"] = "Tự Lấy Kiếm Rengoku",
+		["Auto Key Rengoku"] = "Tự Lấy Chìa Rengoku",
+		["Auto Dragon Trident"] = "Tự Lấy Đinh Ba Rồng",
+		["Auto Long Sword"] = "Tự Lấy Long Sword",
+		["Auto Black Spikey"] = "Tự Lấy Black Spikey",
+		["Auto Dark Blade V3"] = "Tự Nâng Dark Blade V3",
+		["Auto Midnight Blade"] = "Tự Lấy Midnight Blade",
+		["Auto Darkbeard"] = "Tự Đánh Râu Đen",
+		["Auto Unlocked DonSwan"] = "Tự Mở Khoá Don Swan",
+		["Auto Swan Glasses"] = "Tự Lấy Kính Swan",
+		["Auto Bigmom"] = "Tự Đánh Big Mom",
+		["Auto Canvendish Sword"] = "Tự Lấy Kiếm Cavendish",
+		["Auto Twin Hooks"] = "Tự Lấy Song Móc",
+		["Auto Serpent Bow"] = "Tự Lấy Cung Rắn",
+		["Auto Lei Accessory"] = "Tự Lấy Vòng Hoa Lei",
+		["Auto Teleport Barista Cousin"] = "Tự Bay Đến Barista Cousin",
+		["Buy Buso Colors"] = "Mua Màu Haki",
+		["Auto Rainbow Colors"] = "Tự Lấy Haki Cầu Vồng",
+		["Accept Rainbow Quest Faster"] = "Nhận Nhiệm Vụ Cầu Vồng Nhanh",
+		["Auto Farm Observation"] = "Tự Cày Haki Quan Sát",
+		["Auto Observation V2"] = "Tự Lấy Haki Quan Sát V2",
+		["Auto Done Bartilo Quest"] = "Tự Làm Nhiệm Vụ Bartilo",
+		["Auto Done Citizen Quest"] = "Tự Làm Nhiệm Vụ Citizen",
+		["Auto Training Dummy"] = "Tự Đánh Hình Nộm",
+		["Auto Superhuman"] = "Tự Lấy Superhuman",
+		["Auto DeathStep"] = "Tự Lấy Death Step",
+		["Auto Sharkman Karate"] = "Tự Lấy Sharkman Karate",
+		["Auto ElectricClaw"] = "Tự Lấy Electric Claw",
+		["Auto DragonTalon"] = "Tự Lấy Dragon Talon",
+		["Auto Godhuman"] = "Tự Lấy Godhuman",
+		["Auto SanguineArt"] = "Tự Lấy Sanguine Art",
+		["Auto Find Mirage Island"] = "Tự Tìm Đảo Bí Ẩn",
+		["Esp Mirage Island"] = "Định Vị Đảo Bí Ẩn",
+		["Auto Tween To Mirage Island"] = "Tự Bay Đến Đảo Bí Ẩn",
+		["Auto Tween To Highest Point"] = "Tự Bay Lên Điểm Cao Nhất",
+		["Auto Collect Gear"] = "Tự Nhặt Bánh Răng",
+		["Change Transparency can see"] = "Làm Bánh Răng Hiện Rõ",
+		["Auto Tween Advanced Fruit Dealer"] = "Tự Bay Đến Người Bán Trái Nâng Cao",
+		["Auto Collect Mirage Chest"] = "Tự Nhặt Rương Đảo Bí Ẩn",
+		["Talk With Stone"] = "Nói Chuyện Với Đá",
+		["Auto Look At Moon"] = "Tự Nhìn Trăng",
+		["Look Moon + Auto V3"] = "Nhìn Trăng + Tự Bật V3",
+		["Auto Upgrade Mink"] = "Tự Nâng Tộc Mink",
+		["Auto Upgrade Human"] = "Tự Nâng Tộc Người",
+		["Auto Upgrade Angel"] = "Tự Nâng Tộc Thiên Thần",
+		["Auto Upgrade FishMan"] = "Tự Nâng Tộc Người Cá",
+		["Auto Pull Lever"] = "Tự Kéo Cần Gạt",
+		["Auto Train V4"] = "Tự Luyện V4",
+		["Teleport to Temple of Time"] = "Bay Đến Đền Thời Gian",
+		["Teleport to Ancient One"] = "Bay Đến Ancient One",
+		["Teleport to Ancient Clock"] = "Bay Đến Đồng Hồ Cổ",
+		["Auto Teleport to Race Doors"] = "Tự Bay Đến Cửa Tộc",
+		["Auto Complete Trial Race"] = "Tự Hoàn Thành Thử Thách Tộc",
+		["Auto Kill Player After Trial"] = "Tự Hạ Người Chơi Sau Thử Thách",
+		["Dojo Quest"] = "Nhiệm Vụ Võ Đường",
+		["Auto Dojo Trainer"] = "Tự Làm Nhiệm Vụ Võ Đường",
+		["Auto Dragon Hunter"] = "Tự Làm Thợ Săn Rồng",
+		["Tween To Upgrade Droco Trial"] = "Bay Đến Nơi Nâng Cấp Draco",
+		["Auto Drago (V1)"] = "Tự Làm Drago (V1)",
+		["Auto Drago (V2)"] = "Tự Làm Drago (V2)",
+		["Auto Drago (V3)"] = "Tự Làm Drago (V3)",
+		["Auto Relic Drago Trial [Beta]"] = "Tự Làm Thử Thách Drago [Thử Nghiệm]",
+		["Auto Train Drago v4"] = "Tự Luyện Drago V4",
+		["Tween to Drago Trials"] = "Bay Đến Thử Thách Drago",
+		["Swap Drago Race"] = "Đổi Tộc Drago",
+		["Upgrade Dragon Talon With Uzoth"] = "Nâng Dragon Talon Với Uzoth",
+		["Craft Dragonheart"] = "Chế Dragonheart",
+		["Craft Dragonstorm"] = "Chế Dragonstorm",
+		["Craft Dino Hood"] = "Chế Mũ Khủng Long",
+		["Craft T-Rex Skull"] = "Chế Sọ T-Rex",
+		["Craft Volcanic Magnet"] = "Chế Nam Châm Núi Lửa",
+		["Auto Find Prehistoric Island"] = "Tự Tìm Đảo Tiền Sử",
+		["Auto Start Prehistoric Event"] = "Tự Bắt Đầu Sự Kiện Tiền Sử",
+		["Auto Patch Prehistoric Event"] = "Tự Vá Lỗ Núi Lửa",
+		["Kill Aura"] = "Đánh Lan Xung Quanh",
+		["Auto Collect Dino Bones"] = "Tự Nhặt Xương Khủng Long",
+		["Auto Collect Dragon Eggs"] = "Tự Nhặt Trứng Rồng",
+		["Auto Reset When Complete Volcano"] = "Tự Hồi Sinh Khi Xong Núi Lửa",
+		["Remove Lighting Effect"] = "Xoá Hiệu Ứng Ánh Sáng",
+		["Ship Speed Modifier"] = "Chỉnh Tốc Độ Thuyền",
+		["Ship Speed"] = "Tốc Độ Thuyền",
+		["Auto Press W"] = "Tự Nhấn Phím W",
+		["No Clip Ship"] = "Thuyền Đi Xuyên Vật",
+		["Craft SharkTooth"] = "Chế Răng Cá Mập",
+		["Craft TerrorJaw"] = "Chế Hàm Kinh Hoàng",
+		["Craft SharkAnchor"] = "Chế Mỏ Neo Cá Mập",
+		["Craft LeviathanCrown"] = "Chế Vương Miện Leviathan",
+		["Craft LeviathanShield"] = "Chế Khiên Leviathan",
+		["Craft LeviathanBoat"] = "Chế Thuyền Leviathan",
+		["Craft LegendaryScroll"] = "Chế Cuộn Giấy Huyền Thoại",
+		["Craft MythicalScroll"] = "Chế Cuộn Giấy Thần Thoại",
+		["Select Boats"] = "Chọn Thuyền",
+		["Buy Boats"] = "Mua Thuyền",
+		["Select Sea Level"] = "Chọn Cấp Biển",
+		["Auto Sail Boat"] = "Tự Lái Thuyền",
+		["Auto Shark"] = "Tự Đánh Cá Mập",
+		["Auto Piranha"] = "Tự Đánh Cá Piranha",
+		["Auto Terror Shark"] = "Tự Đánh Cá Mập Kinh Hoàng",
+		["Auto Fish Crew Member"] = "Tự Đánh Thuỷ Thủ Người Cá",
+		["Auto Haunted Crew Member"] = "Tự Đánh Thuỷ Thủ Ma",
+		["Auto Attack PirateGrandBrigade"] = "Tự Đánh Hạm Đội Hải Tặc",
+		["Auto Attack Fish Boat"] = "Tự Đánh Thuyền Người Cá",
+		["Auto Attack Sea Beast"] = "Tự Đánh Quái Biển",
+		["Auto Find Kitsune Island"] = "Tự Tìm Đảo Cáo",
+		["Auto Teleport to Shrine Actived"] = "Tự Bay Đến Đền Đã Kích Hoạt",
+		["Auto Collect Azure Ember"] = "Tự Nhặt Lửa Xanh",
+		["Auto Trade Azure Ember"] = "Tự Đổi Lửa Xanh",
+		["Trade Items Azure"] = "Đổi Vật Phẩm Azure",
+		["Talk with kitsune statue"] = "Nói Chuyện Với Tượng Cáo",
+		["Buy Spy"] = "Mua Tin Từ Gián Điệp",
+		["Auto Teleport Frozen Dimension"] = "Tự Bay Vào Vùng Băng Giá",
+		["Auto Drive To Hydra Island"] = "Tự Lái Đến Đảo Hydra",
+		["Auto Attack Leviathan"] = "Tự Đánh Leviathan",
+		["Blue Flower"] = "Hoa Xanh",
+		["Red Flower"] = "Hoa Đỏ",
+		["Gear"] = "Bánh Răng",
+		["Esp Berry"] = "Định Vị Quả Mọng",
+		["Esp Player"] = "Định Vị Người Chơi",
+		["Esp Chest"] = "Định Vị Rương",
+		["Esp Fruit"] = "Định Vị Trái Ác Quỷ",
+		["Esp Island"] = "Định Vị Đảo",
+		["Esp Flower"] = "Định Vị Hoa",
+		["Esp Legendary Sword"] = "Định Vị Người Bán Kiếm Huyền Thoại",
+		["Esp Haki Color"] = "Định Vị Người Bán Màu Haki",
+		["Esp Gear"] = "Định Vị Bánh Răng",
+		["Esp SeaEvent Island"] = "Định Vị Đảo Sự Kiện Biển",
+		["Esp Advanced Dealer"] = "Định Vị Người Bán Nâng Cao",
+		["Auto Random Fruit"] = "Tự Quay Trái",
+		["Auto Drop Fruit"] = "Tự Vứt Trái",
+		["Auto Store Fruit"] = "Tự Cất Trái",
+		["Auto Tween to Fruit"] = "Tự Bay Đến Trái",
+		["Auto Collect Fruit"] = "Tự Nhặt Trái",
+		["Select Fruit Shop"] = "Chọn Trái Trong Cửa Hàng",
+		["Auto Buy Fruit Shop"] = "Tự Mua Trái Cửa Hàng",
+		["Select Chip"] = "Chọn Chip",
+		["Auto Select Dungeon Chip"] = "Tự Chọn Chip Phó Bản",
+		["Get Fruit In Inventory Below 1M"] = "Lấy Trái Dưới 1M Trong Kho",
+		["Buy Dungeon Chips [Beli]"] = "Mua Chip Phó Bản [Beli]",
+		["Buy Dungeon Chips [Devil Fruit]"] = "Mua Chip Phó Bản [Trái]",
+		["Auto Buy Chip [Beli]"] = "Tự Mua Chip [Beli]",
+		["Auto Buy Chip [Devil Fruit]"] = "Tự Mua Chip [Trái]",
+		["Auto Start Raid"] = "Tự Bắt Đầu Tập Kích",
+		["Auto Raid + Next Island"] = "Tự Tập Kích + Qua Đảo",
+		["Auto Awakening"] = "Tự Thức Tỉnh",
+		["Auto Teleport To Lab"] = "Tự Bay Đến Phòng Thí Nghiệm",
+		["Buy Microchip Law"] = "Mua Vi Mạch Law",
+		["Start Law Raids"] = "Bắt Đầu Tập Kích Law",
+		["Auto Buy Microchip Law"] = "Tự Mua Vi Mạch Law",
+		["Auto Start Law Raids"] = "Tự Bắt Đầu Tập Kích Law",
+		["Auto Kill Law"] = "Tự Đánh Law",
+		["Auto Farm Dungeon"] = "Tự Cày Phó Bản",
+		["TP Exit (1)"] = "Bay Đến Cửa Ra (1)",
+		["TP Exit (2)"] = "Bay Đến Cửa Ra (2)",
+		["TP Exit (3)"] = "Bay Đến Cửa Ra (3)",
+		["TP Exit (4)"] = "Bay Đến Cửa Ra (4)",
+		["Select Players"] = "Chọn Người Chơi",
+		["Teleport To Select Players"] = "Bay Đến Người Chơi Đã Chọn",
+		["Spectate Select Players"] = "Xem Người Chơi Đã Chọn",
+		["Select Aim Method"] = "Chọn Kiểu Ngắm",
+		["Aimbot Method Skills"] = "Ngắm Tự Động Chiêu",
+		["Aimbot Camera Closet Players"] = "Ngắm Camera Người Gần Nhất",
+		["Get player quests"] = "Nhận Nhiệm Vụ Săn Người",
+		["Auto Get PlayerQuest"] = "Tự Nhận Nhiệm Vụ Săn Người",
+		["Auto Kill Player Quest"] = "Tự Hạ Mục Tiêu Nhiệm Vụ",
+		["Auto Enable PvP"] = "Tự Bật PvP",
+		["Auto Safe Mode"] = "Tự Bật Chế Độ An Toàn",
+		["Enable Fly"] = "Bật Bay",
+		["Speed Fly Mode"] = "Tốc Độ Bay",
+		["Dash No Cooldown"] = "Lướt Không Hồi Chiêu",
+		["Instance Mink V3 [ INF ]"] = "Mink V3 Vô Hạn",
+		["Instance Energy [ INF ]"] = "Năng Lượng Vô Hạn",
+		["Instance Soru [ INF ]"] = "Soru Vô Hạn",
+		["Instance Observation Range [ INF ]"] = "Tầm Haki Quan Sát Vô Hạn",
+		["Ignore Same Teams"] = "Bỏ Qua Cùng Phe",
+		["Accept Allies"] = "Chấp Nhận Đồng Minh",
+		["Travel East Blue (World 1)"] = "Đến East Blue (Thế Giới 1)",
+		["Travel Dressrosa (World 2)"] = "Đến Dressrosa (Thế Giới 2)",
+		["Travel Zou (World 3)"] = "Đến Zou (Thế Giới 3)",
+		["Select Travelling"] = "Chọn Nơi Đến",
+		["Auto Travel"] = "Tự Di Chuyển",
+		["Select Portal"] = "Chọn Cổng",
+		["requestEntrance"] = "Đi Qua Cổng",
+		["Select NPCs"] = "Chọn NPC",
+		["Auto Tween to NPC"] = "Tự Bay Đến NPC",
+		["Buy Buso"] = "Mua Haki Vũ Trang",
+		["Buy Geppo"] = "Mua Đạp Không",
+		["Buy Soru"] = "Mua Soru",
+		["Buy Ken"] = "Mua Haki Quan Sát",
+		["Buy Black Leg"] = "Mua Black Leg",
+		["Buy Electro"] = "Mua Electro",
+		["Buy Fishman Karate"] = "Mua Fishman Karate",
+		["Buy DragonClaw"] = "Mua Dragon Claw",
+		["Buy Superhuman"] = "Mua Superhuman",
+		["Buy Death Step"] = "Mua Death Step",
+		["Buy Sharkman Karate"] = "Mua Sharkman Karate",
+		["Buy ElectricClaw"] = "Mua Electric Claw",
+		["Buy DragonTalon"] = "Mua Dragon Talon",
+		["Buy Godhuman"] = "Mua Godhuman",
+		["Buy SanguineArt"] = "Mua Sanguine Art",
+		["Buy Tomoe Ring"] = "Mua Nhẫn Tomoe",
+		["Buy Black Cape"] = "Mua Áo Choàng Đen",
+		["Buy Swordsman Hat"] = "Mua Mũ Kiếm Sĩ",
+		["Buy Bizarre Rifle"] = "Mua Súng Bizarre",
+		["Buy Ghoul Mask"] = "Mua Mặt Nạ Ghoul",
+		["Buy Cutlass"] = "Mua Cutlass",
+		["Buy Katana"] = "Mua Katana",
+		["Buy Iron Mace"] = "Mua Chuỳ Sắt",
+		["Buy Duel Katana"] = "Mua Song Kiếm",
+		["Buy Triple Katana"] = "Mua Tam Kiếm",
+		["Buy Pipe"] = "Mua Ống Sắt",
+		["Buy Dual-Headed Blade"] = "Mua Kiếm Hai Đầu",
+		["Buy Bisento"] = "Mua Bisento",
+		["Buy Soul Cane"] = "Mua Gậy Linh Hồn",
+		["Buy Slingshot"] = "Mua Ná",
+		["Buy Musket"] = "Mua Súng Hoả Mai",
+		["Buy Dual Flintlock"] = "Mua Song Súng",
+		["Buy Flintlock"] = "Mua Súng Lục",
+		["Buy Refined Flintlock"] = "Mua Súng Lục Nâng Cấp",
+		["Buy Cannon"] = "Mua Đại Bác",
+		["Buy Kabucha"] = "Mua Kabucha",
+		["Buy Refund Stats"] = "Mua Hoàn Điểm Chỉ Số",
+		["Buy Reroll Race"] = "Mua Đổi Tộc",
+		["Buy Ghoul Race"] = "Mua Tộc Ghoul",
+		["Buy Cyborg Race (2.5k)"] = "Mua Tộc Cyborg (2.5k)",
+		["Buy Draco Race"] = "Mua Tộc Draco",
+		["Redeem All Codes"] = "Nhập Tất Cả Code",
+		["Rejoin Server"] = "Vào Lại Máy Chủ",
+		["Hop Server"] = "Đổi Máy Chủ",
+		["Hop to Lowest Players"] = "Sang Máy Chủ Ít Người Nhất",
+		["Hop to Lowest Pings Server"] = "Sang Máy Chủ Ping Thấp Nhất",
+		["Input Job Id"] = "Nhập Job ID",
+		["Teleport [Job ID]"] = "Vào Máy Chủ [Job ID]",
+		["Copy JobID"] = "Sao Chép Job ID",
+		["Open Awakenings Expert"] = "Mở Bảng Thức Tỉnh",
+		["Open Title Selection"] = "Mở Bảng Danh Hiệu",
+		["Disable Chat GUI"] = "Ẩn Khung Chat",
+		["Disable Leader Board GUI"] = "Ẩn Bảng Xếp Hạng",
+		["Set Pirate Team"] = "Vào Phe Hải Tặc",
+		["Set Marine Team"] = "Vào Phe Hải Quân",
+		["Unlock All Portals"] = "Mở Khoá Tất Cả Cổng",
+		["Select Haki States"] = "Chọn Kiểu Haki",
+		["ChangeBusoStage"] = "Đổi Cấp Haki",
+		["Turn on RTX Mode"] = "Bật Đồ Hoạ RTX",
+		["Turn on Fast Mode"] = "Bật Chế Độ Nhanh",
+		["Turn on Low CPU"] = "Bật Tiết Kiệm CPU",
+		["Turn on increase Boats"] = "Bật Tăng Tốc Thuyền",
+		["Remove Sky Fog"] = "Xoá Sương Mù",
+		["Rain Fruits (Client)"] = "Mưa Trái (Chỉ Mình Thấy)",
+		["Turn on Full Bright"] = "Bật Sáng Toàn Màn",
+		["Select Time"] = "Chọn Thời Gian",
+		["Turn on Time"] = "Bật Chỉnh Thời Gian",
+		["Turn on Walk on Water"] = "Bật Đi Trên Nước",
+		["Turn on Ice Walk"] = "Bật Đi Trên Băng",
+		["VzNamHub : Blox Fruit comeback"] = "VzNamHub : Blox Fruit Đã Trở Lại",
+		["Info And Status"] = "Thông Tin",
+		["Farming"] = "Cày Quái",
+		["Setting"] = "Cài Đặt",
+		["Fishing"] = "Câu Cá",
+		["Quest And Item"] = "Nhiệm Vụ Và Đồ",
+		["Sea Event"] = "Sự Kiện Biển",
+		["Mirage And Race"] = "Đảo Bí Ẩn Và Tộc",
+		["Volcano Event"] = "Sự Kiện Núi Lửa",
+		["Stats And Esp"] = "Chỉ Số Và Định Vị",
+		["Fruit And Raid"] = "Trái Và Tập Kích",
+		["Local Player"] = "Người Chơi",
+		["Teleport"] = "Dịch Chuyển",
+		["Shopping"] = "Mua Sắm",
+		["Miscellaneous"] = "Linh Tinh",
+		["Time Zone"] = "Múi Giờ",
+		["Game Time"] = "Thời Gian Chơi",
+		["Mirage Island"] = "Đảo Bí Ẩn",
+		["Status"] = "Trạng Thái",
+		["Not Found"] = "Không Tìm Thấy",
+		["Kitsune Island"] = "Đảo Cáo",
+		["Prehistoric Island"] = "Đảo Tiền Sử",
+		["Frozen Dimension"] = "Vùng Băng Giá",
+		["Cake Prince Status"] = "Tình Trạng Cake Prince",
+		["Rip Indra"] = "Rip Indra",
+		["Full Moon"] = "Trăng Tròn",
+		["Legendary Sword"] = "Kiếm Huyền Thoại",
+		["Bone"] = "Xương",
+		["Off"] = "Chưa Bật",
+		["Quest"] = "Nhiệm Vụ",
+		["Cancelling old quest"] = "Đang Huỷ Nhiệm Vụ Cũ",
+		["Flying to NPC"] = "Đang Bay Đến NPC",
+		["Taking quest"] = "Đang Nhận Nhiệm Vụ",
+		["Attacking"] = "Đang Đánh Quái",
+		["Flying to mob spawn"] = "Đang Bay Đến Bãi Quái",
+		["No spawn found"] = "Không Thấy Bãi Quái",
+		["Chest"] = "Rương",
+		["Collect Berry"] = "Nhặt Quả Mọng",
+		["Farm Mob"] = "Đánh Quái",
+		["Farm All Island"] = "Cày Tất Cả Đảo",
+		["Farm Elite Hunter"] = "Săn Elite",
+		["Elite Progress"] = "Tiến Độ Elite",
+		["Farm Rip Indra"] = "Đánh Rip Indra",
+		["Farming Cake"] = "Cày Bánh",
+		["Killed"] = "Đã Hạ",
+		["Farming Bone"] = "Cày Xương",
+		["You Have"] = "Bạn Có",
+		["Tyrant of the Skies"] = "Bạo Chúa Bầu Trời",
+		["Eyes"] = "Mắt",
+		["Farm Material"] = "Cày Nguyên Liệu",
+		["Farm Boss"] = "Đánh Boss",
+		["Farming Mastery"] = "Cày Thông Thạo",
+		["Update 30 / Magnet Token"] = "Bản 30 / Xu Nam Châm",
+		["Loading..."] = "Đang Tải...",
+		["Idle"] = "Đang Nghỉ",
+		["Settings / Configure"] = "Cài Đặt / Cấu Hình",
+		["Stats Upgrade"] = "Nâng Chỉ Số",
+		["Skull Guitars / Misc"] = "Skull Guitar / Khác",
+		["Quest Number"] = "Nhiệm Vụ Số",
+		["Quest Numbers"] = "Nhiệm Vụ Số",
+		["Collect!!"] = "Nhặt!!",
+		["No Quest!!"] = "Không Có Nhiệm Vụ!!",
+		["yama quest 1"] = "Yama Nhiệm Vụ 1",
+		["yama quest 2"] = "Yama Nhiệm Vụ 2",
+		["yama quest 3"] = "Yama Nhiệm Vụ 3",
+		["tushita quest 1"] = "Tushita Nhiệm Vụ 1",
+		["tushita quest 2"] = "Tushita Nhiệm Vụ 2",
+		["CDK done!!"] = "Đã Xong CDK!!",
+		["Pole / God Enal's"] = "Gậy / God Enel",
+		["Buso/Aura Colours"] = "Màu Haki",
+		["Instinct / Observation"] = "Haki Quan Sát",
+		["Fighting Melee Styles"] = "Võ Cận Chiến",
+		["Mystic Island / Full Moon"] = "Đảo Bí Ẩn / Trăng Tròn",
+		["Moon"] = "Trăng",
+		["True"] = "Có",
+		["False"] = "Không",
+		["3 / 8 [ Next Night ]"] = "3 / 8 [ Đêm Sau ]",
+		["4 / 8 [ Full Moon ]"] = "4 / 8 [ Trăng Tròn ]",
+		["5 / 8 [ Last Night ]"] = "5 / 8 [ Đêm Cuối ]",
+		["Upgrade Races V2 And V3"] = "Nâng Tộc V2 Và V3",
+		["Trials Quest V4"] = "Thử Thách V4",
+		["Tiers - V4"] = "Bậc V4",
+		["Drago Trial"] = "Thử Thách Drago",
+		["Volcanic Crafting"] = "Chế Đồ Núi Lửa",
+		["Sea Event / Setting Sail"] = "Sự Kiện Biển / Ra Khơi",
+		["Crafting Items"] = "Chế Tạo Đồ",
+		["Choose Sea Event"] = "Chọn Sự Kiện Biển",
+		["Entity Sea Event"] = "Quái Sự Kiện Biển",
+		["Kitsune Island / Event"] = "Đảo Cáo / Sự Kiện",
+		["Frozen Dimension Event"] = "Sự Kiện Vùng Băng Giá",
+		["Spy Leviathan"] = "Gián Điệp Leviathan",
+		["Already Done!!"] = "Đã Xong!!",
+		["Esp"] = "Định Vị",
+		["Fruits Options"] = "Tuỳ Chọn Trái",
+		["Dungeon Event / Raiding"] = "Phó Bản / Tập Kích",
+		["Items Law/Order Sword"] = "Đồ Law / Kiếm Order",
+		["Raids Dungeons"] = "Tập Kích Phó Bản",
+		["Combat / AimBot"] = "Chiến Đấu / Ngắm Tự Động",
+		["All Players"] = "Tổng Người Chơi",
+		["Aimbot - Skills"] = "Ngắm Tự Động - Chiêu",
+		["Quests Players"] = "Nhiệm Vụ Săn Người",
+		["LocalPlayer Settings"] = "Cài Đặt Nhân Vật",
+		["Travel - Worlds"] = "Di Chuyển - Thế Giới",
+		["Travel - Island"] = "Di Chuyển - Đảo",
+		["Travel - Portal"] = "Di Chuyển - Cổng",
+		["Travel - NPCs"] = "Di Chuyển - NPC",
+		["Shop Options"] = "Tuỳ Chọn Cửa Hàng",
+		["Fighting - Style"] = "Võ Thuật",
+		["Accessory"] = "Phụ Kiện",
+		["Weapon World1"] = "Vũ Khí Sea 1",
+		["Fragments shop"] = "Cửa Hàng Mảnh Vỡ",
+		["Server - Function"] = "Máy Chủ",
+		["Player Gui / Others"] = "Giao Diện / Khác",
+		["Graphics / Haki Stats"] = "Đồ Hoạ / Haki",
+		["Search"] = "Tìm Kiếm",
+		["Click"] = "Bấm",
+	}
+	local LANG_FILE = "VzNamHub_lang.txt"
+	local lang = "VI"
+
+	pcall(function()
+		if isfile and isfile(LANG_FILE) then
+			lang = readfile(LANG_FILE) == "EN" and "EN" or "VI"
+		end
+	end)
+
+	local function one(part)
+		if DICT[part] then
+			return DICT[part]
+		end
+
+		local head, sep, tail = string.match(part, "^(.-)(%s*:%s*)(.*)$")
+
+		if head and DICT[head] then
+			return DICT[head] .. sep .. (DICT[tail] or tail)
+		end
+
+		part = string.gsub(part, "Hour %(h%)", "Giờ")
+		part = string.gsub(part, "Minute %(m%)", "Phút")
+		part = string.gsub(part, "Second %(s%)", "Giây")
+
+		return part
+	end
+
+	local function translate(text)
+		if lang ~= "VI" or text == "" then
+			return text
+		end
+
+		if DICT[text] then
+			return DICT[text]
+		end
+
+		local parts = string.split(text, " | ")
+
+		for i, part in ipairs(parts) do
+			parts[i] = one(part)
+		end
+
+		return table.concat(parts, " | ")
+	end
+
+	local renders = setmetatable({}, { __mode = "k" })
+
+	local function watchProperty(obj, prop)
+		local original = obj[prop]
+		local shown = original
+
+		local function render()
+			shown = translate(original)
+
+			if obj[prop] ~= shown then
+				obj[prop] = shown
+			end
+		end
+
+		obj:GetPropertyChangedSignal(prop):Connect(function()
+			if obj[prop] ~= shown then
+				original = obj[prop]
+
+				if not (obj:IsA("TextBox") and obj:IsFocused()) then
+					render()
+				else
+					shown = original
+				end
+			end
+		end)
+
+		renders[obj] = renders[obj] or {}
+		table.insert(renders[obj], render)
+		render()
+	end
+
+	local function watch(obj)
+		if obj.Name == "VzLang" then
+			return
+		end
+
+		if obj:IsA("TextLabel") or obj:IsA("TextButton") then
+			watchProperty(obj, "Text")
+		elseif obj:IsA("TextBox") then
+			watchProperty(obj, "Text")
+			watchProperty(obj, "PlaceholderText")
+		end
+	end
+
+	for _, gui in ipairs({ Library_Function.Gui, Library_Function.NotiGui }) do
+		gui.DescendantAdded:Connect(watch)
+
+		for _, obj in ipairs(gui:GetDescendants()) do
+			watch(obj)
+		end
+	end
+
+	local createWindow = Library.CreateWindow
+
+	Library.CreateWindow = function(...)
+		local window = createWindow(...)
+		local logo = Library_Function.Gui:FindFirstChild("Ruafimg", true)
+
+		if logo then
+			local button = Instance.new("TextButton")
+
+			button.Name = "VzLang"
+			button.Position = UDim2.new(0, 38, 0.5, -10)
+			button.Size = UDim2.new(0, 70, 0, 20)
+			button.BackgroundColor3 = getgenv().UIColor["Button Color"]
+			button.BorderSizePixel = 0
+			button.Font = Enum.Font.GothamBold
+			button.TextSize = 12
+			button.TextColor3 = Color3.fromRGB(255, 255, 255)
+			button.ZIndex = 20
+			button.Parent = logo.Parent
+			Instance.new("UICorner", button).CornerRadius = UDim.new(0, 6)
+
+			local function refresh()
+				button.Text = lang == "VI" and "VI ▸ ENG" or "ENG ▸ VI"
+			end
+
+			refresh()
+			button.MouseButton1Click:Connect(function()
+				lang = lang == "VI" and "EN" or "VI"
+
+				pcall(function()
+					writefile(LANG_FILE, lang)
+				end)
+
+				refresh()
+
+				for _, list in pairs(renders) do
+					for _, render in ipairs(list) do
+						render()
+					end
+				end
+			end)
+		end
+
+		return window
+	end
 end
 
 return Library
