@@ -1,3 +1,5 @@
+--VzNamHub GUI
+local RunService = game:GetService('RunService')
 --Section.BackgroundColor3 = cache.UIColor["Background 3 Color"]
 --Background 1 Color
 local cache = {}
@@ -9,7 +11,7 @@ cache.listtab = {}
 local DisableAnimation = game.Players.LocalPlayer.PlayerGui:FindFirstChild('TouchGui')
 local gg
 local IndexUIColor = {
-	["Border Color"] = Color3.fromRGB(168, 128, 255),
+	["Border Color"] = Color3.fromRGB(255, 128, 162),
 	["Click Effect Color"] = Color3.fromRGB(230, 230, 230),
 	["Setting Icon Color"] = Color3.fromRGB(230, 230, 230),
 	["Logo Image"] = "rbxassetid://139680899478857",
@@ -18,28 +20,28 @@ local IndexUIColor = {
 	["GUI Text Color"] = Color3.fromRGB(230, 230, 230),
 	["Text Color"] = Color3.fromRGB(230, 230, 230),
 	["Placeholder Text Color"] = Color3.fromRGB(178, 178, 178),
-	["Title Text Color"] = Color3.fromRGB(170, 85, 255),
+	["Title Text Color"] = Color3.fromRGB(255, 85, 131),
 	["Background Main Color"] = Color3.fromRGB(18, 18, 22),
 	["Background 1 Color"] = Color3.fromRGB(28, 28, 34),
 	["Background 1 Transparency"] = 0.1,
 	["Background 2 Color"] = Color3.fromRGB(38, 38, 46),
 	["Background 3 Color"] = Color3.fromRGB(48, 48, 56),
 	["Background Image"] = "",
-	["Page Selected Color"] = Color3.fromRGB(200, 0, 255),
-	["Section Text Color"] = Color3.fromRGB(200, 0, 255),
-	["Section Underline Color"] = Color3.fromRGB(200, 0, 255),
-	["Toggle Border Color"] = Color3.fromRGB(200, 0, 255),
+	["Page Selected Color"] = Color3.fromRGB(255, 0, 69),
+	["Section Text Color"] = Color3.fromRGB(255, 0, 69),
+	["Section Underline Color"] = Color3.fromRGB(255, 0, 69),
+	["Toggle Border Color"] = Color3.fromRGB(255, 0, 69),
 	["Toggle Checked Color"] = Color3.fromRGB(230, 230, 230),
 	["Toggle Desc Color"] = Color3.fromRGB(185, 185, 185),
 	["Button Color"] = Color3.fromRGB(35,35,35),
 	["Label Color"] = Color3.fromRGB(35,35,35),
 	["Dropdown Icon Color"] = Color3.fromRGB(230, 230, 230),
-	["Dropdown Selected Color"] = Color3.fromRGB(170, 170, 255),
-	["Dropdown Selected Check Color"] = Color3.fromRGB(160, 143, 255),
-	["Textbox Highlight Color"] = Color3.fromRGB(170, 85, 255),
-	["Box Highlight Color"] = Color3.fromRGB(170, 85, 255),
-	["Slider Line Color"] = Color3.fromRGB(45, 22, 67),
-	["Slider Highlight Color"] = Color3.fromRGB(179, 116, 255),
+	["Dropdown Selected Color"] = Color3.fromRGB(255, 170, 193),
+	["Dropdown Selected Check Color"] = Color3.fromRGB(255, 143, 173),
+	["Textbox Highlight Color"] = Color3.fromRGB(255, 85, 131),
+	["Box Highlight Color"] = Color3.fromRGB(255, 85, 131),
+	["Slider Line Color"] = Color3.fromRGB(67, 22, 34),
+	["Slider Highlight Color"] = Color3.fromRGB(255, 116, 154),
 	["Tween Animation 1 Speed"] = DisableAnimation and 0 or 0.25,
 	["Tween Animation 2 Speed"] = DisableAnimation and 0 or 0.5,
 	["Tween Animation 3 Speed"] = DisableAnimation and 0 or 0.1,
@@ -49,6 +51,13 @@ local IndexUIColor = {
 --game.Players.LocalPlayer.PlayerGui
 
 cache.UIColor = IndexUIColor
+
+-- logo VzNamHub
+pcall(function()
+	local getAsset = getcustomasset or getsynasset
+	writefile("VzNamHub_logo.jpg", game:HttpGet("https://raw.githubusercontent.com/lenguyenvietnam0-stack/VzNamHubanhnen/main/IMG_20261024_125441.jpg"))
+	cache.UIColor["Logo Image"] = getAsset("VzNamHub_logo.jpg")
+end)
 
 cache.UIToggled = false
 
@@ -331,7 +340,7 @@ local libCreateNoti = function(Setting)
 	local colorG = tostring(Library_Function.Getcolor(cache.UIColor['Title Text Color'])[2])
 	local colorB = tostring(Library_Function.Getcolor(cache.UIColor['Title Text Color'])[3])
 	local color = colorR .. ',' .. colorG .. ',' .. colorB
-	TextLabelNoti.Text = "<font color=\"rgb(" .. color .. ")\">Teddy Hub</font> "..cache.TitleNameNoti
+	TextLabelNoti.Text = "<font color=\"rgb(" .. color .. ")\">VzNamHub</font> "..cache.TitleNameNoti
 
 	TextLabelNoti.Name = "TextLabelNoti"
 	TextLabelNoti.Parent = Topnoti
@@ -450,7 +459,7 @@ Library.CreateNoti = Library.Notify
 function Library.CreateMain(Setting)
 
 	Setting = Setting or {}
-	local TitleNameMain = "by vhai"
+	local TitleNameMain = ""
 	cache.MainDesc = Setting.Desc or ""
 
 	local djtmemay = false
@@ -480,6 +489,7 @@ function Library.CreateMain(Setting)
 	Main.Position = UDim2.new(0.5, 0, 0.5, 0)
 	Main.AnchorPoint = Vector2.new(0.5, 0.5)
 	Main.Size = UDim2.new(0, 629, 0, 359)
+	Instance.new("UIScale", Main).Scale = 0.85
 
 	makeDraggable(Main, Main)
 
@@ -503,7 +513,7 @@ function Library.CreateMain(Setting)
 	local colorG = tostring(Library_Function.Getcolor(cache.UIColor['Title Text Color'])[2])
 	local colorB = tostring(Library_Function.Getcolor(cache.UIColor['Title Text Color'])[3])
 	local color = colorR .. ',' .. colorG .. ',' .. colorB
-	local displayTitle = tostring(Setting.Title or "Teddy Hub"):gsub("&", "&amp;"):gsub("<", "&lt;"):gsub(">", "&gt;")
+	local displayTitle = tostring(Setting.Title or "VzNamHub"):gsub("&", "&amp;"):gsub("<", "&lt;"):gsub(">", "&gt;")
 	local displayDesc = Setting.Desc or Setting.Subtitle or "- Blox Fruits"
 
 	MainContainer = Instance.new("ImageLabel")
@@ -614,7 +624,7 @@ function Library.CreateMain(Setting)
 	ControlList.Active = true
 	ControlList.BackgroundColor3 = Color3.fromRGB(230, 230, 230)
 	ControlList.BackgroundTransparency = 1.000
-	ControlList.BorderColor3 = Color3.fromRGB(27, 42, 53)
+	ControlList.BorderColor3 = Color3.fromRGB(53, 27, 34)
 	ControlList.BorderSizePixel = 0
 	ControlList.Position = UDim2.new(0, 0, 0, 30)
 	ControlList.Size = UDim2.new(1, -5, 1, -30)
@@ -692,7 +702,7 @@ function Library.CreateMain(Setting)
 
 
 	UIListLayout:GetPropertyChangedSignal("AbsoluteContentSize"):Connect(function()
-		ControlList.CanvasSize = UDim2.new(0, 0, 0, UIListLayout.AbsoluteContentSize.Y + 5)
+		ControlList.CanvasSize = UDim2.new(0, 0, 0, UIListLayout.AbsoluteContentSize.Y / 0.85 + 5)
 	end)
 
 	local Shadow = Instance.new("ImageLabel", Main)
@@ -886,7 +896,7 @@ function Library.CreateMain(Setting)
 		PageList.Active = true
 		PageList.BackgroundColor3 = Color3.fromRGB(230, 230, 230)
 		PageList.BackgroundTransparency = 1.000
-		PageList.BorderColor3 = Color3.fromRGB(27, 42, 53)
+		PageList.BorderColor3 = Color3.fromRGB(53, 27, 34)
 		PageList.BorderSizePixel = 0
 		PageList.Position = UDim2.new(0, 5, 0, 30)
 		PageList.Size = UDim2.new(1, -10, 1, -30)
@@ -901,7 +911,7 @@ function Library.CreateMain(Setting)
 		Pagelistlayout.SortOrder = Enum.SortOrder.LayoutOrder
 		Pagelistlayout.Padding = UDim.new(0, 5)
 		Pagelistlayout:GetPropertyChangedSignal("AbsoluteContentSize"):Connect(function()
-			PageList.CanvasSize = UDim2.new(0, 0, 0, Pagelistlayout.AbsoluteContentSize.Y)
+			PageList.CanvasSize = UDim2.new(0, 0, 0, Pagelistlayout.AbsoluteContentSize.Y / 0.85)
 		end)
 
 
@@ -1229,7 +1239,7 @@ function Library.CreateMain(Setting)
 			 local lastKnownHeight = -1
 
 			SectionList:GetPropertyChangedSignal("AbsoluteContentSize"):Connect(function()
-                local newHeight = SectionList.AbsoluteContentSize.Y + 5
+                local newHeight = SectionList.AbsoluteContentSize.Y / 0.85 + 5
                 
                 -- Thêm "điều kiện bảo vệ": Chỉ chạy code nếu chiều cao thực sự thay đổi
                 if newHeight == lastKnownHeight then
@@ -1299,7 +1309,7 @@ function Library.CreateMain(Setting)
 				check.Name = "check"
 				check.Parent = checkbox
 				check.AnchorPoint = Vector2.new(0.5, 0.5)
-				check.BackgroundColor3 = Color3.fromRGB(200, 0, 255)
+				check.BackgroundColor3 = Color3.fromRGB(255, 0, 69)
 				check.BackgroundTransparency = 0
 				check.Position = UDim2.new(0.5, 0, 0.5, 0)
 				check.Size = UDim2.new(0,0,0,0)
@@ -1555,10 +1565,10 @@ function Library.CreateMain(Setting)
 
 				noguchi_9.Enabled = true
 				noguchi_9.Color = ColorSequence.new{
-					ColorSequenceKeypoint.new(0.000, Color3.fromRGB(225, 60, 255)),
-					ColorSequenceKeypoint.new(0.400, Color3.fromRGB(201, 0, 255)),
-					ColorSequenceKeypoint.new(0.600, Color3.fromRGB(175, 0, 235)),
-					ColorSequenceKeypoint.new(1.000, Color3.fromRGB(145, 0, 210))
+					ColorSequenceKeypoint.new(0.000, Color3.fromRGB(255, 60, 113)),
+					ColorSequenceKeypoint.new(0.400, Color3.fromRGB(255, 0, 69)),
+					ColorSequenceKeypoint.new(0.600, Color3.fromRGB(235, 0, 63)),
+					ColorSequenceKeypoint.new(1.000, Color3.fromRGB(210, 0, 57))
 				}
 				noguchi_9.Offset = Vector2.new(0, 0)
 				noguchi_9.Rotation = 90
@@ -1647,7 +1657,7 @@ function Library.CreateMain(Setting)
 				noguchi_13.Selectable = false
 				noguchi_13.Visible = true
 				noguchi_13.ImageTransparency = 0.65
-				noguchi_13.ImageColor3 = Color3.fromRGB(180, 0, 255)
+				noguchi_13.ImageColor3 = Color3.fromRGB(255, 0, 69)
 				noguchi_13.AnchorPoint = Vector2.new(0.5, 0.5)
 				noguchi_13.Image = "rbxassetid://5028857084"
 				noguchi_13.ImageRectOffset = Vector2.new(0, 0)
@@ -1919,7 +1929,7 @@ function Library.CreateMain(Setting)
 				ImgDrop.Parent = Topdrop
 				ImgDrop.AnchorPoint = Vector2.new(1, 0.5)
 				ImgDrop.BackgroundTransparency = 1.000
-				ImgDrop.BorderColor3 = Color3.fromRGB(27, 42, 53)
+				ImgDrop.BorderColor3 = Color3.fromRGB(53, 27, 34)
 				ImgDrop.Position = UDim2.new(1, -6, 0.5, 0)
 				ImgDrop.Size = UDim2.new(0, 15, 0, 15)
 				ImgDrop.Image = "rbxassetid://6954383209"
@@ -1971,7 +1981,7 @@ function Library.CreateMain(Setting)
 				ScrollContainerList.Padding = UDim.new(0, 5)
 
 				ScrollContainerList:GetPropertyChangedSignal("AbsoluteContentSize"):Connect(function()
-					DropdownScroll.CanvasSize = UDim2.new(0, 0, 0, 10 + ScrollContainerList.AbsoluteContentSize.Y + 5)
+					DropdownScroll.CanvasSize = UDim2.new(0, 0, 0, 10 + ScrollContainerList.AbsoluteContentSize.Y / 0.85 + 5)
 				end)
 
 				local isbusy = false
@@ -2035,7 +2045,7 @@ function Library.CreateMain(Setting)
 							SampleItem.Parent = ScrollContainer
 							SampleItem.BackgroundColor3 = Color3.fromRGB(60, 60, 60)
 							SampleItem.BackgroundTransparency = 1.000
-							SampleItem.BorderColor3 = Color3.fromRGB(27, 42, 53)
+							SampleItem.BorderColor3 = Color3.fromRGB(53, 27, 34)
 							SampleItem.LayoutOrder = 1
 							SampleItem.Position = UDim2.new(0, 0, 0.208333328, 0)
 							SampleItem.Size = UDim2.new(1, 0, 0, 25)
@@ -2049,7 +2059,7 @@ function Library.CreateMain(Setting)
 							SampleItemBG.AnchorPoint = Vector2.new(0.5, 0.5)
 							SampleItemBG.BackgroundColor3 = v and cache.UIColor["Dropdown Selected Check Color"] or Color3.fromRGB(255, 255, 255)
 							SampleItemBG.BackgroundTransparency = v and .5 or 1
-							SampleItemBG.BorderColor3 = Color3.fromRGB(27, 42, 53)
+							SampleItemBG.BorderColor3 = Color3.fromRGB(53, 27, 34)
 							SampleItemBG.Position = UDim2.new(0.5, 0, 0.5, 0)
 							SampleItemBG.Size = UDim2.new(1, 0, 1, 0)
 
@@ -2061,7 +2071,7 @@ function Library.CreateMain(Setting)
 							SampleItemTitle.Parent = SampleItemBG
 							SampleItemTitle.BackgroundColor3 = Color3.fromRGB(255, 255, 255)
 							SampleItemTitle.BackgroundTransparency = 1.000
-							SampleItemTitle.BorderColor3 = Color3.fromRGB(27, 42, 53)
+							SampleItemTitle.BorderColor3 = Color3.fromRGB(53, 27, 34)
 							SampleItemTitle.Position = UDim2.new(0, 10, 0, 0)
 							SampleItemTitle.Size = UDim2.new(1, -40, 0, 25)
 							SampleItemTitle.Font = Enum.Font.GothamBlack
@@ -2332,7 +2342,7 @@ function Library.CreateMain(Setting)
 								SampleItem.Parent = ScrollContainer
 								SampleItem.BackgroundColor3 = Color3.fromRGB(60, 60, 60)
 								SampleItem.BackgroundTransparency = 1.000
-								SampleItem.BorderColor3 = Color3.fromRGB(27, 42, 53)
+								SampleItem.BorderColor3 = Color3.fromRGB(53, 27, 34)
 								SampleItem.LayoutOrder = 1
 								SampleItem.Position = UDim2.new(0, 0, 0.208333328, 0)
 								SampleItem.Size = UDim2.new(1, 0, 0, 25)
@@ -2346,7 +2356,7 @@ function Library.CreateMain(Setting)
 								SampleItemBG.AnchorPoint = Vector2.new(0.5, 0.5)
 								SampleItemBG.BackgroundColor3 = Color3.fromRGB(255, 255, 255)
 								SampleItemBG.BackgroundTransparency = 1
-								SampleItemBG.BorderColor3 = Color3.fromRGB(27, 42, 53)
+								SampleItemBG.BorderColor3 = Color3.fromRGB(53, 27, 34)
 								SampleItemBG.Position = UDim2.new(0.5, 0, 0.5, 0)
 								SampleItemBG.Size = UDim2.new(1, 0, 1, 0)
 
@@ -2358,7 +2368,7 @@ function Library.CreateMain(Setting)
 								SampleItemTitle.Parent = SampleItemBG
 								SampleItemTitle.BackgroundColor3 = Color3.fromRGB(255, 255, 255)
 								SampleItemTitle.BackgroundTransparency = 1.000
-								SampleItemTitle.BorderColor3 = Color3.fromRGB(27, 42, 53)
+								SampleItemTitle.BorderColor3 = Color3.fromRGB(53, 27, 34)
 								SampleItemTitle.Position = UDim2.new(0, 10, 0, 0)
 								SampleItemTitle.Size = UDim2.new(1, -40, 0, 25)
 								SampleItemTitle.Font = Enum.Font.GothamBlack
