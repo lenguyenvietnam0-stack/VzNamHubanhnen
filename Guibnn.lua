@@ -243,6 +243,7 @@ floatingLogo.BackgroundTransparency = 1
 floatingLogo.AnchorPoint = Vector2.new(0.5, 0.5)
 floatingLogo.Position = UDim2.fromScale(0.5, 0.5)
 floatingLogo.Size = UDim2.fromOffset(30, 30)
+Instance.new("UICorner", floatingLogo).CornerRadius = UDim.new(1, 0)
 
 Library.ToggleKey = Enum.KeyCode.LeftControl
 
@@ -579,6 +580,8 @@ function Library.CreateMain(Setting)
 	Ruafimg.Size = UDim2.new(0, cache.T1 and 30 or 25, 0, cache.T1 and 15 or 25)
 	Ruafimg.Image = Library.LogoImage
 
+
+	Instance.new("UICorner", Ruafimg).CornerRadius = UDim.new(1, 0)
 
 	TextLabelMain.Name = "TextLabelMain"
 	TextLabelMain.Parent = TopMain
